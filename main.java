@@ -1,4 +1,4 @@
-public class ma43in {
+public class main {
     public static void main(String[] args) {
 
         int[] arr = {1, 2, 3, 5, 6};

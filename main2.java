@@ -1,4 +1,4 @@
-public class Main {
+public class main2 {
     public static void main(String[] args) {
 
         int[] arr = {16, 17, 4, 3, 5, 2};
